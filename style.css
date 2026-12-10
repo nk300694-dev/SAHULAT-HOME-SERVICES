@@ -654,6 +654,8 @@ footer{
   .card{
     width: 100%;
   max-width: 768px;
+    height:auto;
+    object-fit:cover;
   }
   .visit{
     flex-direction: column;
@@ -661,6 +663,8 @@ footer{
     padding: 30px 15px;
   }
   .gellery img{
-    height: 110px;
+    height: auto;
+    with:100%;
+    display:block
   }
 }
